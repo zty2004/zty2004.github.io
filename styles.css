@@ -181,16 +181,17 @@ h3 {
 
 .timeline-date {
   display: grid;
-  justify-items: start;
+  inline-size: 5.25rem;
+  justify-items: center;
   gap: .25rem;
   color: var(--accent);
   font-size: .875rem;
   font-variant-numeric: tabular-nums;
+  text-align: center;
 }
 
 .date-divider {
   height: .75rem;
-  margin-inline-start: .25rem;
   border-inline-start: 1px dashed var(--accent);
 }
 
