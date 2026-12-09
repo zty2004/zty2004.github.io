@@ -121,7 +121,7 @@ h1 {
 .section {
   padding-block: clamp(2.25rem, 5vw, 3.5rem);
   border-top: 1px solid var(--line);
-  scroll-margin-top: 4rem;
+  scroll-margin-top: 4.5rem;
 }
 
 h2 {
@@ -162,14 +162,14 @@ h3 {
 
 .timeline li {
   display: grid;
-  grid-template-columns: 7rem minmax(0, 1fr);
+  grid-template-columns: 12.5rem minmax(0, 1fr);
   gap: 1rem;
   padding-block: 1rem;
 }
 
 .timeline li + li { border-top: 1px solid var(--line); }
 
-.timeline time {
+.timeline-date {
   color: var(--accent);
   font-size: .875rem;
   font-variant-numeric: tabular-nums;
@@ -178,5 +178,16 @@ h3 {
 @media (max-width: 42rem) {
   .wrap { width: calc(100% - 2.5rem); }
   .research-grid { grid-template-columns: 1fr; }
-  .timeline li { grid-template-columns: 5rem minmax(0, 1fr); gap: .75rem; }
+  .timeline li { grid-template-columns: 1fr; gap: .35rem; }
+}
+
+@media (max-width: 25rem) {
+  .header-inner {
+    flex-wrap: wrap;
+    column-gap: 1rem;
+    row-gap: 0;
+    padding-block: .5rem;
+  }
+
+  .section { scroll-margin-top: 5.5rem; }
 }
